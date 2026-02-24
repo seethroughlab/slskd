@@ -1017,7 +1017,7 @@ namespace slskd.Transfers.Downloads
                                 Share = System.IO.FileShare.None, // exclusive access for the duration of the download
                                 UnixCreateMode = unixFileMode,
                             })),
-                    size: transfer.Size,
+                    size: transfer.Size > 0 ? transfer.Size : null,
                     startOffset: 0,
                     token: null,
                     cancellationToken: cancellationToken,
